@@ -24,3 +24,6 @@ Elige el color antes de pulsar la foto o añadir el producto al carrito.
 Puedes guardar dos colores del mismo artículo en líneas distintas.
 La actualización de colores se copia sobre la carpeta cadencia existente.
 No requiere importar otra vez la base de datos.
+
+
+comentario de prueba para GitHub
