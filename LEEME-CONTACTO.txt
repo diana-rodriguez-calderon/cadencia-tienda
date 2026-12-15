@@ -1,0 +1,31 @@
+CADENCIA · Contacto, idiomas y Navidad
+
+Extrae el ZIP en la carpeta de la tienda donde está index.php. En XAMPP,
+importa únicamente contacto.sql dentro de tienda_cadencia con phpMyAdmin.
+No es necesario volver a importar database.sql ni ejercicio-3.sql.
+
+El formulario de contacto guarda las consultas en MySQL. Puedes leerlas
+en Administrar productos > Buzón de consultas. El horario que se muestra
+es de demostración y está pendiente de confirmación.
+
+El selector ES / EN recuerda el idioma en la sesión. Las fichas de los
+nueve productos iniciales están traducidas. Los textos nuevos que
+introduzcas desde el panel se muestran tal cual.
+
+reCAPTCHA v2 (casilla)
+La versión local funciona sin claves de Google. Aplica validación en
+servidor, token CSRF, un campo trampa y una pausa de 30 segundos entre
+envíos de la misma sesión.
+
+Para activar reCAPTCHA, configura estas variables en Apache/XAMPP y
+reinicia Apache. Usa un registro de reCAPTCHA v2 adecuado para el host.
+
+  CADENCIA_RECAPTCHA_SITE_KEY     Clave de sitio de reCAPTCHA v2.
+  CADENCIA_RECAPTCHA_SECRET_KEY   Clave secreta (solo en el servidor).
+  CADENCIA_RECAPTCHA_HOST         Host autorizado (localhost por defecto).
+
+Puedes usar SetEnv en la configuración privada de Apache. Evita poner la
+clave secreta en archivos dentro de htdocs. Si indicas una sola clave,
+el envío se bloquea hasta completar la configuración. Con ambas claves,
+el visitante pulsa Activar reCAPTCHA antes de cargar el servicio de Google.
+PHP debe poder acceder por HTTPS a la verificación de Google.

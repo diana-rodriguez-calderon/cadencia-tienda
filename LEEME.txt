@@ -1,0 +1,26 @@
+CADENCIA · Tienda local de ciclismo para XAMPP
+
+1. Extrae la carpeta cadencia del ZIP dentro de C:\xampp\htdocs.
+2. Enciende Apache y MySQL en XAMPP.
+3. En http://localhost/phpmyadmin/ importa cadencia/database.sql.
+   El archivo crea la base tienda_cadencia con nueve productos de ejemplo.
+4. Abre http://localhost/cadencia/.
+
+La base y la sesión del carrito usan nombres propios para que puedas
+seguir abriendo el proyecto de clase en http://localhost/shop_aula/.
+Los precios y productos son ejemplos. El carrito funciona en local.
+
+Pulsa una foto para abrirla en grande. Recorre los ángulos una vez
+en unos 7 segundos. Puedes pausar o avanzar con las flechas. Cierra
+con el botón Cerrar o con Escape. El nombre abre la ficha del producto.
+Para usar tus propias fotos, copia el archivo a img/ y registra su ruta
+en el formulario de alta o en la base de datos. Una portada img/bici.jpg
+puede usar img/bici-vistas.webp (cuatro vistas en una cuadrícula 2 × 2)
+o img/bici-giro.mp4 (clip cuadrado sin audio).
+
+Colores
+Cada uno de los nueve productos de ejemplo tiene cuatro opciones.
+Elige el color antes de pulsar la foto o añadir el producto al carrito.
+Puedes guardar dos colores del mismo artículo en líneas distintas.
+La actualización de colores se copia sobre la carpeta cadencia existente.
+No requiere importar otra vez la base de datos.

@@ -1,0 +1,11 @@
+CADENCIA · Ejercicio 3
+
+1. Extrae los archivos de este ZIP en la carpeta donde están index.php
+   y el login.php con el que ya entras. Acepta reemplazar los archivos.
+2. Si ya existe la tabla usuarios en tienda_cadencia, omite la importación.
+   En una instalación nueva, importa ejercicio-3.sql desde phpMyAdmin.
+3. En phpMyAdmin, abre tienda_cadencia > usuarios > Examinar. En tu cuenta,
+   pulsa Editar, cambia el campo rol de usuario a admin y guarda.
+   El registro crea siempre cuentas con el rol usuario.
+4. Abre login.php y entra con tu cuenta. Sigue Administrar productos.
+   El panel permite añadir, editar y eliminar productos.

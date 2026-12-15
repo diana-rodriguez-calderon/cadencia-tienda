@@ -1,0 +1,12 @@
+USE tienda_cadencia;
+
+CREATE TABLE IF NOT EXISTS mensajes_contacto (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    email VARCHAR(190) NOT NULL,
+    tema VARCHAR(24) NOT NULL,
+    referencia VARCHAR(40) DEFAULT NULL,
+    mensaje TEXT NOT NULL,
+    idioma ENUM('es', 'en') NOT NULL,
+    creado_en TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
