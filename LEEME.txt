@@ -26,4 +26,3 @@ La actualización de colores se copia sobre la carpeta cadencia existente.
 No requiere importar otra vez la base de datos.
 
 
-comentario de prueba para GitHub
